@@ -1,0 +1,14 @@
+# Example configuration for getsms.py
+# Save your actual values in config.txt (do not commit secrets).
+
+# IP address or full URL of the router/api endpoint
+ip=192.168.0.1
+
+# Notification settings
+bark=YOUR_BARK_DEVICE_TOKEN_HERE
+# Telegram bot token and chat id (chatid must be numeric)
+tg=YOUR_TELEGRAM_BOT_TOKEN_HERE
+chatid=YOUR_CHAT_ID_HERE
+
+# Notification mode: "bark", "tg", "both", or "none"
+mode=none
